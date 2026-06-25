@@ -1,0 +1,2 @@
+# Lc
+claude code
